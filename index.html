@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b13">
+  <title>HIGOKO AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">H</div><div><b>HIGOKO</b><small>AI WORKSPACE</small></div></div>
+      <button class="new-chat" id="newChat">＋ محادثة جديدة</button>
+      <div class="side-label">مساحة العمل</div>
+      <button class="nav-item active" data-mode="chat"><span>✦</span> HIGOKO Chat</button>
+      <button class="nav-item" data-mode="game"><span>▣</span> Game Studio <em>BETA</em></button>
+      <div class="side-bottom">
+        <div class="status-dot"><i></i><span id="connectionText">فحص الاتصال...</span></div>
+        <div class="version">HIGOKO v0.2 · Prototype</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-brand" id="menuToggle">☰ <b>HIGOKO</b></button>
+        <div class="mode-title"><span id="modeIcon">✦</span><b id="modeTitle">HIGOKO Chat</b><small id="modeSubtitle">مساعدك الذكي</small></div>
+        <div class="top-actions"><span class="free-pill">FREE PROTOTYPE</span><button class="icon-btn" id="clearChat" title="مسح المحادثة">⌫</button></div>
+      </header>
+
+      <section class="workspace">
+        <div class="welcome" id="welcome">
+          <div class="hero-orb"><div class="orb-core">H</div></div>
+          <div class="eyebrow">THINK. BUILD. CREATE.</div>
+          <h1>أهلاً بك في <span>HIGOKO</span></h1>
+          <p id="welcomeText">مساحة واحدة للتفكير، التعلّم، وصناعة الأفكار.</p>
+          <div class="suggestions" id="suggestions">
+            <button class="suggestion" data-prompt="اشرح لي فكرة الذكاء الاصطناعي بطريقة بسيطة"><b>✧</b><span>اشرح لي مفهوماً صعباً</span><small>تبسيط وتعلّم</small></button>
+            <button class="suggestion" data-prompt="ساعدني في كتابة خطة لمشروع برمجي"><b>⌘</b><span>خطط لمشروع برمجي</span><small>من الفكرة إلى التنفيذ</small></button>
+            <button class="suggestion" data-prompt="أعطني أفكاراً إبداعية لمشروع جديد"><b>◇</b><span>ابتكر فكرة جديدة</span><small>عصف ذهني</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <div class="composer">
+          <textarea id="prompt" rows="1" placeholder="اكتب رسالتك إلى HIGOKO..." aria-label="رسالتك"></textarea>
+          <button id="send" class="send-btn" aria-label="إرسال">↑</button>
+        </div>
+        <div class="composer-note">قد يخطئ الذكاء الاصطناعي؛ راجع المعلومات المهمة. <span>HIGOKO v0.2</span></div>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

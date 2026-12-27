@@ -1,0 +1,17 @@
+name = "higoko"
+main = "worker.js"
+# هذا التاريخ يفعّل request.signal تلقائياً (إلغاء طلب المزوّد عند قطع المتصفح).
+compatibility_date = "2026-12-25"
+# لا تحذف المتغيرات المضافة من لوحة Cloudflare عند كل نشر
+keep_vars = true
+
+[ai]
+binding = "AI"
+
+# قاعدة بيانات الحسابات والمحادثات. بلا database_id ينشئها wrangler تلقائياً عند أول نشر.
+[[d1_databases]]
+binding = "DB"
+database_name = "higoko-db"
+
+[observability]
+enabled = true
